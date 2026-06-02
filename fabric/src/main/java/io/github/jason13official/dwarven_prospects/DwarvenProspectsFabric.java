@@ -1,6 +1,7 @@
 package io.github.jason13official.dwarven_prospects;
 
 import io.github.jason13official.dwarven_prospects.impl.registry.ModBlocks;
+import io.github.jason13official.dwarven_prospects.impl.registry.ModComponents;
 import io.github.jason13official.dwarven_prospects.impl.registry.ModEntities;
 import io.github.jason13official.dwarven_prospects.impl.registry.ModItems;
 import io.github.jason13official.dwarven_prospects.impl.registry.ModMenus;
@@ -29,6 +30,7 @@ public class DwarvenProspectsFabric implements ModInitializer {
     bind(BuiltInRegistries.BLOCK_ENTITY_TYPE, ModTiles::register);
     bind(BuiltInRegistries.MENU, ModMenus::register);
     bind(BuiltInRegistries.CREATIVE_MODE_TAB, ModTabs::register);
+    bind(BuiltInRegistries.DATA_COMPONENT_TYPE, ModComponents::register);
 
     DwarvenProspects.init();
   }

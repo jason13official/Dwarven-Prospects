@@ -1,6 +1,7 @@
 package io.github.jason13official.dwarven_prospects;
 
 import io.github.jason13official.dwarven_prospects.impl.registry.ModBlocks;
+import io.github.jason13official.dwarven_prospects.impl.registry.ModComponents;
 import io.github.jason13official.dwarven_prospects.impl.registry.ModEntities;
 import io.github.jason13official.dwarven_prospects.impl.registry.ModItems;
 import io.github.jason13official.dwarven_prospects.impl.registry.ModMenus;
@@ -41,6 +42,7 @@ public class DwarvenProspectsNeoForge {
     bind(Registries.BLOCK_ENTITY_TYPE, ModTiles::register);
     bind(Registries.MENU, ModMenus::register);
     bind(Registries.CREATIVE_MODE_TAB, ModTabs::register);
+    bind(Registries.DATA_COMPONENT_TYPE, ModComponents::register);
 
     modEventBus.addListener((Consumer<FMLCommonSetupEvent>) event -> {
       // after registration (i.e. entity attributes)
